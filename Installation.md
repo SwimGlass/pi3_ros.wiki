@@ -121,3 +121,24 @@ NOTE: The source installation instructions are for the ROS Kinetic release.
     source devel/setup.bash
 
 照著這個流程就可以把mavros裝好了
+
+## 補充
+
+如果遇到了run out of memory可以參考下面
+if you are running out of memory, you may want to increase your swap memory. Or you might have no swap enabled at all. In Ubuntu (it should work for other distributions as well) you can check your swap by:
+
+    $sudo swapon -s
+
+if it is empty it means you don't have any swap enabled. To add a 1GB swap:
+
+    $sudo dd if=/dev/zero of=/swapfile bs=1024 count=1024k
+    $sudo mkswap /swapfile
+    $sudo swapon /swapfile
+
+Add the following line to the `fstab` to make the swap permanent.
+
+    $sudo vim /etc/fstab
+    
+         /swapfile       none    swap    sw      0       0 
+
+Source and more information can be found here.
