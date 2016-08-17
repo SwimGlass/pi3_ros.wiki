@@ -1,6 +1,6 @@
 ## 前言
 
-我之前已經試過了許許多多的方法 , 這邊列出別人使用但我自己試都不行的方法 , 網路上很多人都很順利 , 歡迎大家來討論
+我之前已經試過了許許多多的方法 , 但是在raspberry pi 3 上面都不行 , 這邊列出別人使用但我自己試都不行的方法 , 網路上很多人都很順利 , 歡迎大家來討論
 http://wiki.ros.org/ROSberryPi/Setting%20up%20ROS%20on%20RaspberryPi
 http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi
 http://wiki.ros.org/indigo/Installation/UbuntuARM
