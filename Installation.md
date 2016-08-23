@@ -128,7 +128,7 @@ Exception caught during install: Error processing 'mavlink' : [mavlink] Checkout
     cd ~/catkin 
 
 and do next
-# 5. Build source
+### 5. Build source
     catkin build
     
     # 6. Make sure that you use setup.bash or setup.zsh from workspace.
