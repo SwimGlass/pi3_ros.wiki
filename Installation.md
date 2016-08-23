@@ -119,7 +119,15 @@ NOTE: The source installation instructions are for the ROS Kinetic release.
     wstool merge -t src /tmp/mavros.rosinstall
     wstool update -t src -j4
     rosdep install --from-paths src --ignore-src -y
+   
+    # if there are some problem like 
+Exception caught during install: Error processing 'mavlink' : [mavlink] Checkout of https://github.com/mavlink/mavlink-gbp-release.git version 2016.8.8 into /home/swimglass/catkin_ws/src/mavlink failed.
     
+    cd ~/catkin_ws/src
+    git clone https://github.com/mavlink/mavlink.git
+    cd ~/catkin 
+
+and do next
     # 5. Build source
     catkin build
     
