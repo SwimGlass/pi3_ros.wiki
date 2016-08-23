@@ -129,7 +129,7 @@ Exception caught during install: Error processing 'mavlink' : [mavlink] Checkout
 
 and do next
 ### 5. Build source
-    catkin build
+    catkin build -j2
     
     # 6. Make sure that you use setup.bash or setup.zsh from workspace.
     #    Else rosrun can't find nodes from this workspace.
