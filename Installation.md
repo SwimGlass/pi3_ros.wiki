@@ -43,17 +43,24 @@ There are many different libraries and tools in ROS. We provided four default co
 In case of problems with the next step, you can use following repositories instead of the ones mentioned above ros-shadow-fixed
 
 - Desktop-Full Install: (Recommended) : ROS, rqt, rviz, robot-generic libraries, 2D/3D simulators, navigation and 2D/3D perception
-    sudo apt-get install ros-kinetic-desktop-full
+
+    sudo apt-get install ros-kinetic-desktop-full //my ubuntu-mate16.04 can't find this
+
   - or click here
 - Desktop Install: ROS, rqt, rviz, and robot-generic libraries
-    sudo apt-get install ros-kinetic-desktop
+    
+    sudo apt-get install ros-kinetic-desktop   //second install
+
   - or click here
 - ROS-Base: (Bare Bones) ROS package, build, and communication libraries. No GUI tools.
-    sudo apt-get install ros-kinetic-ros-base
+    
+    sudo apt-get install ros-kinetic-ros-base  //fist install
+
   - or click here
 - Individual Package: You can also install a specific ROS package (replace underscores with dashes of the package name):
     sudo apt-get install ros-kinetic-PACKAGE
   - e.g.
+    
     sudo apt-get install ros-kinetic-slam-gmapping
 
 To find available packages, use:
