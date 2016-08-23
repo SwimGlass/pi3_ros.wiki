@@ -44,17 +44,17 @@ In case of problems with the next step, you can use following repositories inste
 
 - Desktop-Full Install: (Recommended) : ROS, rqt, rviz, robot-generic libraries, 2D/3D simulators, navigation and 2D/3D perception
 
-    sudo apt-get install ros-kinetic-desktop-full //my ubuntu-mate16.04 can't find this
+     sudo apt-get install ros-kinetic-desktop-full //my ubuntu-mate16.04 can't find this
 
   - or click here
 - Desktop Install: ROS, rqt, rviz, and robot-generic libraries
     
-    sudo apt-get install ros-kinetic-desktop   //second install
+     sudo apt-get install ros-kinetic-desktop   //second install
 
   - or click here
 - ROS-Base: (Bare Bones) ROS package, build, and communication libraries. No GUI tools.
     
-    sudo apt-get install ros-kinetic-ros-base  //fist install
+     sudo apt-get install ros-kinetic-ros-base  //fist install
 
   - or click here
 - Individual Package: You can also install a specific ROS package (replace underscores with dashes of the package name):
